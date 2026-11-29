@@ -81,7 +81,7 @@
             "open_issues": 104,
             "owner": "google-deepmind",
             "repo": "open_spiel",
-            "stars": 5625,
+            "stars": 5627,
             "topics": [
               "cpp",
               "games",
@@ -228,7 +228,7 @@
             "id": 338274995,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T20:34:08Z",
+            "last_commit": "2026-11-29T11:03:49Z",
             "open_issues": 0,
             "owner": "uoftcprg",
             "repo": "pokerkit",
@@ -423,7 +423,7 @@
             "open_issues": 91,
             "owner": "bupticybee",
             "repo": "TexasSolver",
-            "stars": 2628,
+            "stars": 2629,
             "topics": [
               "game-theory",
               "game-theory-algorithms",
@@ -476,7 +476,7 @@
             "open_issues": 10,
             "owner": "b-inary",
             "repo": "postflop-solver",
-            "stars": 386,
+            "stars": 387,
             "topics": [
               "counterfactual-regret-minimization",
               "game-theory",
@@ -503,7 +503,7 @@
             "language": "C++",
             "license": "MIT",
             "last_commit": "2023-09-18T20:03:13Z",
-            "open_issues": 27,
+            "open_issues": 28,
             "owner": "ericgjackson",
             "repo": "slumbot2019",
             "stars": 178,
@@ -571,7 +571,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:28:24.531Z",
+    "last_updated": "2026-11-29T22:38:51.198Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of AI poker resources: research papers, open-source tools, bots, solvers, and strategy guides",
