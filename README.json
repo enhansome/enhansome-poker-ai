@@ -81,7 +81,7 @@
             "open_issues": 108,
             "owner": "google-deepmind",
             "repo": "open_spiel",
-            "stars": 5630,
+            "stars": 5631,
             "topics": [
               "cpp",
               "games",
@@ -148,7 +148,7 @@
             "open_issues": 18,
             "owner": "dickreuter",
             "repo": "neuron_poker",
-            "stars": 727,
+            "stars": 728,
             "topics": [
               "gym-environment",
               "holdem",
@@ -177,7 +177,7 @@
             "open_issues": 21,
             "owner": "ishikota",
             "repo": "PyPokerEngine",
-            "stars": 726,
+            "stars": 727,
             "topics": [
               "ai-poker-game",
               "poker-engine",
@@ -232,7 +232,7 @@
             "open_issues": 0,
             "owner": "uoftcprg",
             "repo": "pokerkit",
-            "stars": 530,
+            "stars": 531,
             "topics": [
               "artificial-intelligence",
               "deep-learning",
@@ -274,7 +274,7 @@
             "open_issues": 8,
             "owner": "dberweger2017",
             "repo": "CFR-NLHE-6max",
-            "stars": 134,
+            "stars": 133,
             "topics": [
               "counterfactual-regret-minimization",
               "deepcfr",
@@ -338,7 +338,7 @@
             "open_issues": 5,
             "owner": "worldveil",
             "repo": "deuces",
-            "stars": 625,
+            "stars": 626,
             "topics": []
           },
           "first_seen": "2026-08-29T00:32:41.054Z"
@@ -359,7 +359,7 @@
             "open_issues": 7,
             "owner": "HenryRLee",
             "repo": "PokerHandEvaluator",
-            "stars": 529,
+            "stars": 530,
             "topics": [
               "7-card-poker",
               "cactus-kev",
@@ -423,7 +423,7 @@
             "open_issues": 91,
             "owner": "bupticybee",
             "repo": "TexasSolver",
-            "stars": 2631,
+            "stars": 2632,
             "topics": [
               "game-theory",
               "game-theory-algorithms",
@@ -476,7 +476,7 @@
             "open_issues": 10,
             "owner": "b-inary",
             "repo": "postflop-solver",
-            "stars": 387,
+            "stars": 386,
             "topics": [
               "counterfactual-regret-minimization",
               "game-theory",
@@ -571,7 +571,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:44:28.761Z",
+    "last_updated": "2026-12-02T13:48:48.336Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of AI poker resources: research papers, open-source tools, bots, solvers, and strategy guides",
